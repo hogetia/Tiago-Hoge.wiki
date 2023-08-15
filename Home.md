@@ -1,7 +1,7 @@
 # Table of content
 1. [My Topic Title 1](#Heading-1)
-2. [My Topic Title 2](#Heading-2)
-3. [My Topic Title 3](#Heading-3)
+2. [Gato](#gato)
+3. [Placeholder for link connection](#placeholder-for-link-connection)
 
 # Heading 1
 
@@ -12,7 +12,7 @@ Here is my text.
 | col1 text | col2 text | abelha |
 | col1 text | col2 text | ovelha |
 
-## Heading 2
+## Gato
 bla bla bla
 
 
@@ -23,7 +23,7 @@ bla bla bla
 
 
 
-### Heading 3
+### Placeholder for link connection
 
 Welcome to the Tiago-Hoge wiki!
 
