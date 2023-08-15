@@ -13,4 +13,4 @@ Here is my text.
 
 Welcome to the Tiago-Hoge wiki!
 
-[aaa.aaa@aaa.com](mailto:aaa.aaa@aaa.com)
+Send an email to [aaa.aaa@aaa.com](mailto:aaa.aaa@aaa.com)
